@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 252" role="img" aria-label="LARKO">
+<title>LARKO</title>
+<defs>
+  <clipPath id="o-shape">
+    <path clip-rule="evenodd" d="M24 0h66l24 24v88l-24 24H24L0 112V24Zm13 28-9 9v62l9 9h40l9-9V37l-9-9Z"/>
+  </clipPath>
+</defs>
+<rect width="728" height="252" fill="#fff"/>
+<g fill="#0A3161" fill-rule="evenodd" transform="translate(43 58)">
+  <path d="M0 0h55v22H42v89h34V92h25v44H0v-22h14V22H0Z"/>
+  <path transform="translate(116)" d="M40 0h43l35 114h9v22H75v-22h14l-6-21H38l-6 21h13v22H-3v-22H6Zm21 22 7.2 21.9h23L72.6 57.4l7.1 22L61 65.8 42.3 79.4l7.1-22-18.6-13.5h23Z"/>
+  <path transform="translate(255)" d="M0 0h91l21 20v45L93 83l19 31h10v22H82L53 86H39v28h12v22H0v-22h12V22H0Zm39 26v35h37l9-8V34l-9-8Z"/>
+  <path transform="translate(392)" d="M0 0h52v22H39v40l39-40H66V0h56v22h-9L71 64l43 50h10v22H85L42 85l-3 3v26h13v22H0v-22h12V22H0Z"/>
+  <g transform="translate(528)" clip-path="url(#o-shape)">
+    <path d="M0 0h114v63H0Z"/>
+    <path fill="#B31942" d="M0 63h114v19H0zm0 27h114v19H0zm0 27h114v19H0z"/>
+  </g>
+</g>
+</svg>

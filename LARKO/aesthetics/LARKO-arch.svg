@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 262" role="img" aria-label="LARKO">
+  <title>LARKO</title>
+  <rect width="690" height="262" fill="#fff"/>
+  <g id="wordmark" fill="#102b4e" fill-rule="evenodd" transform="translate(62 61.5) scale(1.06 1.30)">
+    <path d="M4 0h15q4 0 4 4v82h54q4 0 4 4v13q0 4-4 4H4q-4 0-4-4V4q0-4 4-4Z"/>
+<g transform="translate(90)">
+      <path d="M0 103V55C0 20 20 0 54 0s54 20 54 55v48q0 4-4 4H90q-4 0-4-4V55c0-23-12-36-32-36S22 32 22 55v48q0 4-4 4H4q-4 0-4-4Z"/>
+      <path fill="#A52039" d="M22 61h64v17H22Z"/>
+    </g>
+<path transform="translate(208)" d="M4 0h43c27 0 43 13 43 35 0 17-8 28-23 33l25 34q3 5-3 5H70q-3 0-5-3L42 72H23v31q0 4-4 4H4q-4 0-4-4V4q0-4 4-4Zm19 20v32h23c13 0 20-6 20-16s-7-16-20-16Z"/>
+<path transform="translate(320)" d="M4 0h15q4 0 4 4v44L65 2q2-2 5-2h20q5 0 2 4L54 46l42 56q3 5-3 5H74q-3 0-5-3L39 62 23 79v24q0 4-4 4H4q-4 0-4-4V4q0-4 4-4Z"/>
+<path transform="translate(427)" d="M53-2c32 0 54 22 54 55s-22 56-54 56S0 86 0 53 21-2 53-2Zm0 22c-18 0-29 13-29 33 0 21 11 34 29 34s30-13 30-34c0-20-12-33-30-33Z"/>
+  </g>
+</svg>
